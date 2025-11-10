@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GSAP Advanced Animation</title>
+
+    <!-- ✅ GSAP CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: #111;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        section {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* ✅ Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #222, #111);
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(50px);
+        }
+
+        .circle {
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: #00ffcc;
+            bottom: -100px;
+            opacity: 0.6;
+        }
+
+        /* ✅ Features Section */
+        .features {
+            background: #1a1a1a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .feature-card {
+            width: 200px;
+            height: 200px;
+            background: #222;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 20px;
+            font-size: 1.2rem;
+            opacity: 0;
+            transform: scale(0.8);
+        }
+
+        /* ✅ Final Section */
+        .final {
+            background: linear-gradient(135deg, #00ffcc, #0066ff);
+        }
+
+        .final-text {
+            font-size: 2.5rem;
+            transform: translateY(100px);
+            opacity: 0;
+        }
+
+    </style>
+
+</head>
+
+<body>
+    <!-- ✅ Section 1 -->
+    <section class="hero">
+        <h1 class="hero-title">Welcome to GSAP World 🌎</h1>
+        <div class="circle"></div>
+    </section>
+
+    <!-- ✅ Section 2 -->
+    <section class="features">
+        <div class="feature-card card1">Smooth Animations</div>
+        <div class="feature-card card2">Scroll Triggered</div>
+        <div class="feature-card card3">Timeline Magic</div>
+    </section>
+
+    <!-- ✅ Section 3 -->
+    <section class="final">
+        <h2 class="final-text">The End ✨</h2>
+    </section>
+
+    <script src="script.js"></script>
+
+    <script>
+        // Register ScrollTrigger
+        gsap.registerPlugin(ScrollTrigger);
+
+        // 🌀 HERO ANIMATION (on load)
+        gsap.timeline()
+            .to(".hero-title", {
+                y: 0,
+                opacity: 1,
+                duration: 1.5,
+                ease: "power3.out",
+            })
+            .to(".circle", {
+                y: -300,
+                x: 200,
+                scale: 2,
+                duration: 2,
+                rotation: 360,
+                ease: "elastic.out(1, 0.5)",
+            }, "-=1");
+
+        // 🌪️ FEATURE CARDS ANIMATION (scroll)
+        gsap.timeline({
+            scrollTrigger: {
+                trigger: ".features",
+                start: "top 70%",
+                end: "bottom 50%",
+                scrub: 2,
+            },
+        })
+            .to(".card1", { scale: 1, opacity: 1, y: -30, duration: 1 })
+            .to(".card2", { scale: 1, opacity: 1, y: -30, duration: 1 }, "-=0.5")
+            .to(".card3", { scale: 1, opacity: 1, y: -30, duration: 1 }, "-=0.5");
+
+        // 🌈 BACKGROUND COLOR ANIMATION (scroll)
+        gsap.to(".features", {
+            backgroundColor: "#0044ff",
+            scrollTrigger: {
+                trigger: ".features",
+                start: "top center",
+                end: "bottom top",
+                scrub: true,
+            },
+        });
+
+        // 🌟 FINAL SECTION ANIMATION
+        gsap.to(".final-text", {
+            scrollTrigger: {
+                trigger: ".final",
+                start: "top 80%",
+                end: "top 40%",
+                scrub: 1,
+            },
+            y: 0,
+            opacity: 1,
+            duration: 2,
+            ease: "power2.out",
+        });
+
+    </script>
+</body>
+</html>

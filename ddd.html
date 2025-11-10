@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style >
+    /* Sticky Hero Container */
+.sticky-hero {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Header Section + Navbar */
+.sticky-hero .header-section {
+  width: 100%;
+  z-index: 10;
+  position: relative;
+}
+
+/* Navbar content styling (you can refine as needed) */
+.navbar-content {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 20px 40px;
+  background: rgba(0,0,0,0.7);
+  transition: background 0.3s ease;
+}
+.navbar-content .navbar-logo-dark img.logo-normal {
+  width: 105px;
+}
+.navbar-content .navbar-link-wrap {
+  margin-left: 30px;
+}
+.nav-link .small-text {
+  color: #fff;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+.navbar-button-wrap .navbar-menu-button-wrap-dark {
+  cursor: pointer;
+}
+
+/* Hero/Main Section */
+.sticky-hero .main-section.hero {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: #111;
+  overflow: hidden;
+}
+
+/* Moving Title wrap */
+.hero-moving-title {
+  position: relative;
+  will-change: transform;
+  text-align: left;
+}
+.hero-title-wrap h1 {
+  margin: 0;
+  font-size: 5vw;
+  line-height: 1.1;
+}
+.hero-accent-wrap {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 1vw;
+}
+.hero-accent-shape {
+  display: block;
+  width: 9.64vw;
+  height: 9vw;
+  position: relative;
+}
+.hero-accent-rotate {
+  width: 100%;
+  height: 100%;
+}
+.hero-accent .accent-part {
+  position: absolute;
+  background: #fff;
+  /* parts styling */
+}
+/* Shade version */
+.hero-title-shade {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+/* Hero description */
+.hero-desc-wrap {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  opacity: 1;
+  transition: opacity 0.4s ease;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero-title-wrap h1 {
+    font-size: 8vw;
+  }
+  .hero-desc-wrap {
+    font-size: 1rem;
+  }
+}
+</style>>
+</head>
+<body>
+    
+<div class="sticky-hero">
+    <section class="header-section var-1">
+        <div data-animation="over-right" data-collapse="all" data-duration="500" data-easing="ease-out-quad"
+            data-easing2="ease-in-quad" role="banner" class="navbar-content w-nav">
+            <div class="navbar-wrapper"><a href="/" id="w-node-_46886c73-715f-60b5-8817-d67c53d4e84f-53d4e84c"
+                    aria-current="page" class="navbar-logo-dark w-nav-brand w--current" aria-label="home"><img
+                        width="105" aria-label="Header Logo" alt="Site logo."
+                        src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68be4842b354943c23bcb5be_logo.webp"
+                        loading="lazy" class="logo-normal"></a>
+                <div id="w-node-_46886c73-715f-60b5-8817-d67c53d4e851-53d4e84c" class="navbar-link-wrap"><a
+                        href="#about" class="nav-link w-inline-block">
+                        <div class="small-text">About</div>
+                    </a></div>
+                <div class="navbar-link-wrap"><a href="#Service" class="nav-link w-inline-block">
+                        <div class="small-text">Services</div>
+                    </a></div>
+                <div class="navbar-link-wrap"><a href="#work-window" class="nav-link w-inline-block">
+                        <div class="small-text">Work</div>
+                    </a></div>
+                <div class="navbar-link-wrap"><a href="#cta" class="nav-link w-inline-block">
+                        <div class="small-text">Contact</div>
+                    </a></div>
+                <div id="w-node-_46886c73-715f-60b5-8817-d67c53d4e861-53d4e84c" class="navbar-button-wrap visible">
+                    <div data-w-id="46886c73-715f-60b5-8817-d67c53d4e862"
+                        class="navbar-menu-button-wrap-dark w-nav-button" style="-webkit-user-select: text;"
+                        aria-label="menu" role="button" tabindex="0" aria-controls="w-nav-overlay-0"
+                        aria-haspopup="menu" aria-expanded="false"><img width="23" loading="lazy" alt=""
+                            src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68ae75d3fcbc489fae9798cc_three-horizontal-lines-icon.svg"
+                            class="navbar-icon">
+                        <div class="menu-text"></div>
+                    </div>
+                </div>
+            </div>
+            <nav role="navigation" class="navbar-menu w-nav-menu">
+                <div class="menu-wrap">
+                    <div class="menu-flex">
+                        <div class="navbar-wrapper close">
+                            <div class="navbar-button-wrap">
+                                <div data-w-id="46886c73-715f-60b5-8817-d67c53d4e86c"
+                                    class="navbar-menu-button-wrap-dark w-nav-button" style="-webkit-user-select: text;"
+                                    aria-label="menu" role="button" tabindex="0" aria-controls="w-nav-overlay-0"
+                                    aria-haspopup="menu" aria-expanded="false"><img width="23" loading="lazy" alt=""
+                                        src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68ae75d3fcbc489fae9798cd_close-line-icon.svg"
+                                        class="navbar-icon white"></div>
+                            </div>
+                        </div>
+                        <div class="navbar-menu-wrapper"><a href="#about"
+                                data-w-id="46886c73-715f-60b5-8817-d67c53d4e871"
+                                class="header-link-wrap navbar w-inline-block">
+                                <div class="link-text">
+                                    <div class="navbar-link">About<br></div>
+                                </div>
+                            </a><a href="#Service" data-w-id="46886c73-715f-60b5-8817-d67c53d4e876"
+                                class="header-link-wrap navbar w-inline-block">
+                                <div class="link-text">
+                                    <div class="navbar-link">SERVICE</div>
+                                </div>
+                            </a><a href="#work-window" data-w-id="46886c73-715f-60b5-8817-d67c53d4e87a"
+                                class="header-link-wrap navbar w-inline-block">
+                                <div class="link-text">
+                                    <div class="navbar-link">WORK</div>
+                                </div>
+                            </a><a href="#cta" data-w-id="46886c73-715f-60b5-8817-d67c53d4e87e"
+                                class="header-link-wrap navbar w-inline-block">
+                                <div class="link-text">
+                                    <div class="navbar-link">Contact</div>
+                                </div>
+                            </a></div>
+                    </div><img sizes="(max-width: 1200px) 100vw, 1200px"
+                        srcset="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68ae75d3fcbc489fae9798d1_img8-p-500.webp 500w, https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68ae75d3fcbc489fae9798d1_img8-p-800.webp 800w, https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68ae75d3fcbc489fae9798d1_img8-p-1080.webp 1080w, https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68ae75d3fcbc489fae9798d1_img8.webp 1200w"
+                        alt="A window on white wall."
+                        src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68ae75d3fcbc489fae9798d1_img8.webp"
+                        loading="lazy" class="menu-image">
+                </div>
+            </nav>
+            <div class="w-nav-overlay" data-wf-ignore="" id="w-nav-overlay-0"></div>
+        </div>
+    </section>
+    <section id="hero" class="main-section hero">
+        <div class="w-layout-blockcontainer main-container w-container">
+            <div class="hero-wrap">
+                <div class="hero-moving-title"
+                    style="will-change: transform; transform: translate3d(0%, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg); transform-style: preserve-3d;">
+                    <div class="hero-title-wrap">
+                        <h1 data-w-id="fb9d825e-5fa2-f666-2aae-3902aab5a20c"
+                            style="transform: translate3d(0px, 0%, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg); transform-style: preserve-3d;"
+                            class="default-title">Design</h1>
+                        <div style="transform: translate3d(0px, 0%, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg); will-change: width, height; width: 9.64087vw; height: 9vw; transform-style: preserve-3d;"
+                            class="hero-accent-wrap">
+                            <div class="hero-accent-shape" style="will-change: filter; filter: invert(88.388%);">
+                                <div data-w-id="9b0fee6e-8518-43be-d6f1-eea36f39b1af" class="hero-accent-rotate"
+                                    style="transform: translate3d(0px, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(-64.7496deg) skew(0deg); transform-style: preserve-3d; will-change: transform;">
+                                    <div class="hero-accent"
+                                        style="will-change: transform; transform: translate3d(0px, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(-313.193deg) skew(0deg); transform-style: preserve-3d;">
+                                        <div class="accent-part var-1"></div>
+                                        <div class="accent-part var-2"></div>
+                                        <div class="accent-part var-3"></div>
+                                        <div class="accent-part var-4"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="line-bottom"></div>
+                        </div>
+                        <h1 data-w-id="4cc81edb-691e-166e-097b-1841bfeb20b5"
+                            style="transform: translate3d(0px, 0%, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg); transform-style: preserve-3d;">
+                            that</h1>
+                        <h1 data-w-id="b435cd61-a6fe-6600-d56e-b7a8974d2140"
+                            style="transform: translate3d(0px, 0%, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg); transform-style: preserve-3d;">
+                            matter</h1>
+                    </div>
+                    <div data-w-id="db748b10-221d-6f7a-bc0b-b02180bdc732" class="hero-title-shade"
+                        style="will-change: width, height; width: 33.57%;">
+                        <h1 data-w-id="db748b10-221d-6f7a-bc0b-b02180bdc733"
+                            style="transform: translate3d(0px, 0%, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg); transform-style: preserve-3d;">
+                            Design</h1>
+                        <div class="hero-accent-wrap shade"
+                            style="will-change: width, height; width: 9.64087vw; height: 9vw; transform: translate3d(0px, 0%, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg); transform-style: preserve-3d;">
+                            <div class="hero-accent-shape" style="will-change: filter; filter: invert(88.388%);">
+                                <div data-w-id="db748b10-221d-6f7a-bc0b-b02180bdc737" class="hero-accent-rotate"
+                                    style="transform: translate3d(0px, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(-64.7496deg) skew(0deg); transform-style: preserve-3d; will-change: transform;">
+                                    <div class="hero-accent"
+                                        style="will-change: transform; transform: translate3d(0px, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(-313.193deg) skew(0deg); transform-style: preserve-3d;">
+                                        <div class="accent-part var-1"></div>
+                                        <div class="accent-part var-2"></div>
+                                        <div class="accent-part var-3"></div>
+                                        <div class="accent-part var-4"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="line-bottom"></div>
+                        </div>
+                        <h1 data-w-id="db748b10-221d-6f7a-bc0b-b02180bdc73e"
+                            style="transform: translate3d(0px, 0%, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg); transform-style: preserve-3d;">
+                            that</h1>
+                        <h1 data-w-id="db748b10-221d-6f7a-bc0b-b02180bdc740"
+                            style="transform: translate3d(0px, 0%, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg); transform-style: preserve-3d;">
+                            matter</h1>
+                    </div>
+                </div>
+                <div class="hero-desc-wrap" style="will-change: opacity; opacity: 1;">
+                    <div class="small-text">Studio specialized in crafting identities and design strategy.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    const heroSection = document.querySelector(".sticky-hero .main-section.hero");
+    const movingTitle = document.querySelector(".hero-moving-title");
+
+    // Scroll effect: as you scroll, move the title a bit for parallax
+    window.addEventListener("scroll", function() {
+      const scrollY = window.scrollY || window.pageYOffset;
+      const sectionTop = heroSection.getBoundingClientRect().top;
+      const windowHeight = window.innerHeight;
+
+      // We only effect when the hero is in view
+      if (sectionTop < windowHeight && sectionTop > -windowHeight) {
+        const progress = (windowHeight - sectionTop) / windowHeight;
+        // move up (negative) and slightly scale
+        const translateY = Math.min(progress * 20, 20); // up to 20px
+        const scale = 1 + (progress * 0.05); // up to +5%
+        movingTitle.style.transform = `translate3d(0, -${translateY}px, 0) scale(${scale})`;
+      }
+    });
+
+    // Optional: detect when hero passes certain point to change nav background
+    const nav = document.querySelector(".navbar-content");
+    window.addEventListener("scroll", function() {
+      if (window.scrollY > 100) {
+        nav.style.background = "rgba(0,0,0,0.9)";
+      } else {
+        nav.style.background = "rgba(0,0,0,0.7)";
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
+
